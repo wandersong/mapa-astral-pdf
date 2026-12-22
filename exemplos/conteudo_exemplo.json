@@ -1,0 +1,64 @@
+{
+  "titulo": "Mapa Astral de Fulana Exemplo",
+  "subtitulo": "Leitura pela astrologia tradicional",
+  "linha_signos": "Sol em Virgem · Lua em Virgem · Ascendente em Sagitário",
+  "nota_nascimento": "Nascimento estimado: 17 de setembro de 1982, por volta das 10h45 (horário de Brasília)",
+  "aviso": "A data e a hora foram deduzidas das posições dos planetas no mapa enviado; a cidade não foi informada. As interpretações seguem a astrologia tradicional (helenística e medieval): sete planetas clássicos, casas por signo inteiro, seita, dignidades e regentes de tempo. Astrologia descreve tendências simbólicas, não um destino fechado, e não substitui orientação médica, psicológica ou financeira.",
+  "imagem_mapa": "",
+  "rodape": "Mapa Astral de Fulana Exemplo · Astrologia tradicional",
+  "secoes": [
+    {
+      "titulo": "1. Resumo do mapa",
+      "blocos": [
+        {"tipo": "paragrafo", "texto": "Fulana nasceu de dia, com o <b>Ascendente em Sagitário</b> e exatamente na <b>Lua Nova</b>: o Sol e a Lua estão juntos, em Virgem, na <b>Casa 10</b>, a da carreira."},
+        {"tipo": "paragrafo", "texto": "<b>Saturno</b>, exaltado em Libra, está na casa das equipes: autoridade, senso de justiça e capacidade de manter um grupo unido."},
+        {"tipo": "destaque", "texto": "<b>Em uma frase:</b> uma líder com a cabeça de Virgem e o coração de Sagitário."}
+      ]
+    },
+    {
+      "titulo": "2. Os dados do mapa",
+      "blocos": [
+        {"tipo": "paragrafo", "texto": "Casas por signo inteiro: Casa 1 Sagitário, 2 Capricórnio, 3 Aquário, 4 Peixes, 5 Áries, 6 Touro, 7 Gêmeos, 8 Câncer, 9 Leão, 10 Virgem, 11 Libra, 12 Escorpião."},
+        {"tipo": "tabela", "larguras_cm": [3.2, 3.3, 1.3, 8.7], "linhas": [
+          ["Ponto", "Posição", "Casa", "Condição tradicional"],
+          ["Sol", "24°20' Virgem", "10", "Luz da seita; angular; junto à Lua (Lua Nova)"],
+          ["Saturno", "21°27' Libra", "11", "Exaltado; maléfico da seita"]
+        ]},
+        {"tipo": "subtitulo", "texto": "Aspectos principais"},
+        {"tipo": "lista", "itens": ["<b>Sol junto à Lua</b> (Lua Nova): vontade e emoção unidas num só objetivo.", "<b>Marte em sextil com o Sol e a Lua</b> (4°): energia e capacidade de realização."]}
+      ]
+    },
+    {
+      "titulo": "3. Identidade e personalidade",
+      "blocos": [
+        {"tipo": "pergunta", "texto": "Quais são as qualidades e os defeitos dela?"},
+        {"tipo": "subtitulo", "texto": "Qualidades"},
+        {"tipo": "lista", "itens": ["<b>Competência e organização</b> (Sol, Lua e Vênus em Virgem na Casa 10)."]},
+        {"tipo": "subtitulo", "texto": "Defeitos e desafios"},
+        {"tipo": "lista", "itens": ["<b>Perfeccionismo e autocrítica</b> (Virgem)."]}
+      ]
+    },
+    {
+      "titulo": "9. Saúde e bem-estar (pela tradição)",
+      "blocos": [
+        {"tipo": "pequeno", "texto": "<i>Associações simbólicas da astrologia antiga. Não são diagnóstico nem substituem acompanhamento médico.</i>"},
+        {"tipo": "pergunta", "texto": "Quais pontos do corpo pedem atenção?"},
+        {"tipo": "lista", "itens": ["<b>Sagitário no Ascendente:</b> quadris, coxas, fígado."]}
+      ]
+    },
+    {
+      "titulo": "12. Entendendo o mapa",
+      "sem_quebra_depois": true,
+      "blocos": [
+        {"tipo": "pergunta", "texto": "O que é seita, dignidade e recepção, usando o mapa dela?"},
+        {"tipo": "lista", "itens": ["<b>Seita:</b> o mapa é diurno (Sol acima do horizonte)."]}
+      ]
+    },
+    {
+      "titulo": "Nota final",
+      "blocos": [
+        {"tipo": "paragrafo", "texto": "Esta leitura foi feita a partir do mapa enviado, com data deduzida e hora aproximada. Astrologia é uma linguagem simbólica que descreve tendências; as escolhas continuam sendo dela."}
+      ]
+    }
+  ]
+}
