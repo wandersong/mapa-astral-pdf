@@ -144,3 +144,23 @@ Seções (cada uma em página própria; use blocos `pergunta` para as perguntas)
 - Equilíbrio: para cada desafio, mostre também o recurso do próprio mapa.
 - Datas sempre no formato "março de 2027", "maio e outubro de 2027".
 - Não repita a mesma informação em várias seções; remeta quando necessário.
+
+## 9. Termos que sempre precisam de explicação
+
+Algumas palavras são entendidas de jeitos diferentes pelo leitor. Sempre que usá-las, explique na
+mesma frase (ou na seguinte) **o que significam naquele mapa**, **de onde vêm** e **como aparecem na prática**.
+
+| Termo | O que significa na leitura | De onde costuma vir | Como explicar na prática |
+|---|---|---|---|
+| **Sensual** | Ligado aos **sentidos**, não "sexual" | Lua ou Vênus em Touro, Vênus angular ou no Ascendente, muitos planetas de terra | Sente o mundo pelo corpo: toque, abraço, conforto, comida boa, perfume, música, natureza, coisas bonitas; demonstra carinho com gestos concretos; precisa de calma para relaxar |
+| **Intenso** | Sente e reage com profundidade e força | Escorpião, Marte forte, Plutão (moderno), Casa 8 | Não faz nada pela metade; se envolve de verdade; também pode guardar mágoa |
+| **Magnético** | Presença que chama atenção sem esforço | Vênus ou Marte angular, Marte junto a Vênus, Escorpião no Ascendente | As pessoas notam quando chega; desperta curiosidade |
+| **Desejo / química / carnal** | Atração física | Contatos de Marte com Vênus (no mapa ou entre dois mapas) | Diga que é **uma parte** da atração e mostre as outras (afeto, admiração, segurança, mente); nunca reduza a pessoa a isso |
+| **Frio / distante** | Reservado, contido, não indiferente | Saturno no Ascendente, Capricórnio, Lua em atrito com Saturno | Parece sério à primeira vista, mas sente muito; abre-se com confiança e tempo |
+| **Maléfico / benéfico** | Termos técnicos da tradição | Marte e Saturno / Vênus e Júpiter | Maléfico = traz desafio e esforço; benéfico = traz facilidade. Nenhum é "mau" |
+| **Queda / exílio** | Planeta enfraquecido no signo | Tabela de dignidades | O tema daquele planeta pede mais esforço ou se expressa de forma menos fácil, não "dá errado" |
+| **Cármico** | Lição de vida (leitura moderna) | Nodos, Saturno, Casa 12 | Diga que é uma interpretação moderna e espiritual, não da astrologia tradicional |
+
+Regra geral: se uma palavra puder ser lida com conotação sexual, negativa ou fatalista, **troque por
+uma descrição concreta** ou explique o sentido logo em seguida. Em temas de atração e intimidade,
+escreva com elegância e sem detalhes explícitos.
