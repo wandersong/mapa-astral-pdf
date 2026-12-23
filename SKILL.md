@@ -76,6 +76,11 @@ página interna. Entregue o PDF ao usuário com um resumo de 3 a 5 linhas no cha
 - **Mostre primeiro um resumo no chat** (núcleo do mapa, qualidades, desafios, momento atual) e depois gere o PDF.
 - **Deixe claro o que é estimado:** data deduzida, hora aproximada, cidade não informada.
 - **Linguagem acessível:** explique cada termo técnico na primeira vez que aparecer.
+- **Palavras com duplo sentido:** nunca use termos ambíguos sem explicar o que querem dizer ali.
+  O caso mais comum é **"sensual"**: na leitura, significa *ligado aos sentidos* (toque, conforto,
+  sabor, beleza, natureza, presença física, afeto concreto) e **não** "sexual". Sempre que usar
+  "sensual", "intenso", "magnético", "carnal", "desejo", "química" ou parecidos, diga de onde vem no
+  mapa e descreva em exemplos concretos o que isso significa no dia a dia. Veja a seção 9 do guia.
 - **Nada de fatalismo:** astrologia descreve tendências simbólicas. Use "tende a", "costuma", "pode".
 - **Saúde:** só associações simbólicas tradicionais, sempre com o aviso de que não é diagnóstico.
 - **Filhos, morte, doenças graves:** nunca preveja datas de morte; sobre filhos, diga que nenhum mapa garante ou descarta.
