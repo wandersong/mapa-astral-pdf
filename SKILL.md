@@ -81,6 +81,17 @@ página interna. Entregue o PDF ao usuário com um resumo de 3 a 5 linhas no cha
   sabor, beleza, natureza, presença física, afeto concreto) e **não** "sexual". Sempre que usar
   "sensual", "intenso", "magnético", "carnal", "desejo", "química" ou parecidos, diga de onde vem no
   mapa e descreva em exemplos concretos o que isso significa no dia a dia. Veja a seção 9 do guia.
+- **Analise o mapa inteiro antes de afirmar um traço.** Nunca tire uma característica de um único fator
+  (ex.: "Marte em Libra = evita conflito"). Antes de afirmar qualquer traço de comportamento, cruze pelo
+  menos três pontos: signo, casa, aspectos, regente do planeta, Sol, Lua e Ascendente. Se eles se
+  contradizem, diga isso no texto em vez de escolher um lado. Veja a seção 10 do guia.
+- **Dignidade não é ausência.** Exílio ou queda mostram que a energia se expressa de um jeito diferente ou
+  com mais esforço, não que ela falta. Ex.: Marte em Libra pode brigar muito, só que por justiça.
+- **A pessoa se conhece melhor que o mapa.** Em traços de comportamento, use linguagem de tendência e
+  apresente as duas formas possíveis de viver a configuração. Se a pessoa disser que algo não bate, não
+  insista: reveja a leitura.
+- **Horário estimado:** quando a hora for deduzida ou aproximada, avise que traços ligados ao Ascendente e
+  às casas podem não bater, e dê mais peso aos signos dos planetas.
 - **Nada de fatalismo:** astrologia descreve tendências simbólicas. Use "tende a", "costuma", "pode".
 - **Saúde:** só associações simbólicas tradicionais, sempre com o aviso de que não é diagnóstico.
 - **Filhos, morte, doenças graves:** nunca preveja datas de morte; sobre filhos, diga que nenhum mapa garante ou descarta.
