@@ -1,0 +1,168 @@
+[
+  {
+    "id": "planeta_signo:marte:libra:noturno",
+    "familia": "planeta_signo",
+    "chaves": {
+      "planeta": "marte",
+      "signo": "libra",
+      "seita": "noturno"
+    },
+    "dignidade": "exilio",
+    "temas": [
+      "conflito",
+      "acao",
+      "relacionamentos",
+      "justica"
+    ],
+    "resumo": "Ação guiada por senso de justiça e equilíbrio.",
+    "texto_base": "Em Libra, Marte age de forma medida: a energia de ação passa pelo filtro da justiça e da relação com o outro. Na tradição, Marte está em exílio aqui, o que não significa falta de coragem, e sim uma coragem que precisa de causa. Num mapa noturno, Marte é o maléfico da seita, o que tende a tornar essa energia mais construtiva.",
+    "face_luz": "Defende com firmeza o que é justo; negocia bem; coragem a serviço do outro.",
+    "face_sombra": "Pode comprar todas as brigas por princípio, ou hesitar quando não vê causa clara.",
+    "recurso": "Vênus, regente de Libra: escolher batalhas, buscar acordos.",
+    "na_pratica": [
+      "Reage forte a injustiças",
+      "Prefere resolver conversando, mas não recua quando acha que tem razão"
+    ],
+    "nao_afirmar_sozinho": [
+      "evita conflito",
+      "é passivo",
+      "não sabe se impor"
+    ],
+    "cruzar_com": [
+      "sol",
+      "ascendente",
+      "regente_de_marte",
+      "aspectos_de_marte",
+      "casa_de_marte"
+    ],
+    "termos_a_explicar": [
+      "exílio",
+      "maléfico da seita"
+    ],
+    "fontes": [
+      "Valens, Antologia",
+      "Lilly, Christian Astrology"
+    ],
+    "revisado_por": "",
+    "versao": 1
+  },
+  {
+    "id": "planeta_signo:lua:touro:diurno",
+    "familia": "planeta_signo",
+    "chaves": {
+      "planeta": "lua",
+      "signo": "touro",
+      "seita": "diurno"
+    },
+    "dignidade": "exaltacao",
+    "temas": [
+      "emocoes",
+      "seguranca",
+      "corpo",
+      "afeto"
+    ],
+    "resumo": "Emoções estáveis, necessidade de segurança concreta.",
+    "texto_base": "A Lua está exaltada em Touro, a posição mais forte para ela na tradição. As emoções tendem a ser constantes e a se acalmar com o que é concreto: o corpo, a natureza, uma casa organizada, comida boa, rotina.",
+    "face_luz": "Constância, lealdade, presença física e afetiva.",
+    "face_sombra": "Apego, teimosia, dificuldade com mudanças bruscas.",
+    "recurso": "Vênus, regente de Touro: prazer e beleza como forma de se regular.",
+    "na_pratica": [
+      "Precisa de rotina para se sentir bem",
+      "Demonstra carinho com gestos concretos"
+    ],
+    "nao_afirmar_sozinho": [
+      "possessiva",
+      "materialista"
+    ],
+    "cruzar_com": [
+      "aspectos_da_lua",
+      "casa_da_lua",
+      "fase_da_lua",
+      "regente_da_lua"
+    ],
+    "termos_a_explicar": [
+      "exaltação",
+      "sensual"
+    ],
+    "fontes": [
+      "Ptolomeu, Tetrabiblos"
+    ],
+    "revisado_por": "",
+    "versao": 1
+  },
+  {
+    "id": "regente_casa:7:5",
+    "familia": "regente_casa",
+    "chaves": {
+      "casa_regida": 7,
+      "casa_ocupada": 5
+    },
+    "temas": [
+      "relacionamentos",
+      "prazer",
+      "criatividade"
+    ],
+    "resumo": "Relacionamentos ligados a prazer, lazer e criatividade.",
+    "texto_base": "O regente da Casa 7 está na Casa 5: os relacionamentos se misturam com prazer, criatividade e lazer. É comum conhecer parceiros em contextos de diversão, arte ou eventos.",
+    "face_luz": "Relações alegres, leves e criativas.",
+    "face_sombra": "Buscar só a diversão e fugir do compromisso.",
+    "recurso": "Condição do regente: se forte, contentamento duradouro.",
+    "na_pratica": [
+      "Conhece pessoas em festas, cursos de arte, viagens de lazer"
+    ],
+    "nao_afirmar_sozinho": [
+      "não leva relações a sério"
+    ],
+    "cruzar_com": [
+      "condicao_regente_7",
+      "venus",
+      "parte_do_casamento"
+    ],
+    "termos_a_explicar": [],
+    "fontes": [
+      "Doroteu, Carmen Astrologicum"
+    ],
+    "revisado_por": "",
+    "versao": 1
+  },
+  {
+    "id": "transito:saturno:conjuncao:ascendente",
+    "familia": "transito",
+    "chaves": {
+      "planeta": "saturno",
+      "aspecto": "conjuncao",
+      "ponto": "ascendente"
+    },
+    "temas": [
+      "identidade",
+      "corpo",
+      "responsabilidade"
+    ],
+    "resumo": "Fase de peso pessoal e redefinição de identidade.",
+    "texto_base": "Saturno passa sobre o Ascendente: fase de responsabilidade e redefinição de identidade. O corpo pode pedir mais descanso; a pessoa tende a amadurecer, cortar excessos e assumir compromissos.",
+    "face_luz": "Maturidade, foco, novos compromissos sólidos.",
+    "face_sombra": "Cansaço, autocobrança, sensação de peso.",
+    "recurso": "Rotina, sono, metas realistas.",
+    "na_pratica": [
+      "Mudança de postura diante da vida",
+      "Novas responsabilidades"
+    ],
+    "nao_afirmar_sozinho": [
+      "doença",
+      "crise grave"
+    ],
+    "cruzar_com": [
+      "condicao_saturno_natal",
+      "senhor_do_ano",
+      "firdaria_atual"
+    ],
+    "termos_a_explicar": [
+      "trânsito"
+    ],
+    "fontes": [
+      "Abu Ma'shar, On Solar Revolutions"
+    ],
+    "revisado_por": "",
+    "versao": 1
+  }
+]
