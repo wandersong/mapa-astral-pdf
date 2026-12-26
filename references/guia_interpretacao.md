@@ -164,3 +164,33 @@ mesma frase (ou na seguinte) **o que significam naquele mapa**, **de onde vêm**
 Regra geral: se uma palavra puder ser lida com conotação sexual, negativa ou fatalista, **troque por
 uma descrição concreta** ou explique o sentido logo em seguida. Em temas de atração e intimidade,
 escreva com elegância e sem detalhes explícitos.
+
+
+## 10. Como chegar a um traço sem errar
+
+Erro típico: afirmar um traço a partir de um único fator. Exemplo real: concluir que alguém "evita
+conflito" só por ter Marte em Libra, quando o Sol em Sagitário (franqueza), Marte oposto ao Meio do Céu
+(enfrenta autoridades) e o próprio Libra (signo da justiça) indicavam o contrário: alguém que enfrenta
+de frente o que considera injusto.
+
+Passo a passo antes de escrever qualquer traço de comportamento:
+
+1. **Liste todos os fatores ligados ao tema.** Para conflito/raiva: Marte (signo, casa, dignidade,
+   aspectos), o regente de Marte, planetas na Casa 1, Sol, Lua e Ascendente.
+2. **Veja para onde a maioria aponta.** Três ou mais fatores na mesma direção: pode afirmar como tendência.
+   Fatores divididos: descreva as duas faces ("pode fazer X em uma situação e Y em outra").
+3. **Interprete a dignidade com nuance.** Planeta em exílio ou queda age de forma indireta, irregular ou
+   com esforço; não fica fraco nem ausente. Considere o que o signo valoriza (Libra: justiça; Câncer:
+   proteção; Capricórnio: resultado; Escorpião: lealdade).
+4. **Sol, Lua e Ascendente pesam mais** do que um planeta isolado na descrição da personalidade.
+5. **Escreva como tendência**, apresente as duas formas de viver a configuração e evite frases absolutas
+   sobre o jeito da pessoa.
+6. **Se a hora for estimada**, não baseie traços importantes só em casas ou no Ascendente.
+
+| Configuração | Leitura apressada (evitar) | Leitura completa |
+|---|---|---|
+| Marte em Libra | "Evita conflito" | Luta por justiça e equilíbrio; pode enfrentar de frente o que é injusto ou hesitar quando não há causa clara |
+| Lua em Escorpião (queda) | "Emoções fracas ou frias" | Emoções profundas e reservadas; lealdade forte; dificuldade de esquecer mágoas |
+| Vênus em Escorpião/Áries (exílio) | "Dificuldade de amar" | Ama com intensidade e de forma direta; não gosta de relação morna |
+| Saturno forte | "Pessoa fria" | Responsável, reservada no início, constrói confiança com o tempo |
+| Mercúrio em Peixes (queda) | "Pensa mal" | Pensa por imagens e intuição; menos linear, muito criativo |
